@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [Editors]
 Order=0
 Focused=0
@@ -6,3 +7,13 @@ CursorCol=34
 CursorRow=82
 TopLine=46
 LeftChar=1
+=======
+[Editors]
+Order=0
+Focused=0
+[Editor_0]
+CursorCol=28
+CursorRow=16
+TopLine=1
+LeftChar=1
+>>>>>>> f6a0e5e875279945018bd2751964abefd7a7f8f8
